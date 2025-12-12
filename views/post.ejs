@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+    background-color: rgb(255, 233, 233);
+text-align: center;}
+
+    .buttons{
+        display: flex;
+       justify-content: space-evenly;
+       align-content: space-between;
+
+    }
+
+    </style>
+</head>
+<body>
+    <h2><%= post.title %></h2>
+    <p><%= post.content %></p><br>
+    <div class="buttons">
+        <a href="edit/<%=post.id%>"><button>EDIT</button></a>
+        <a href="delete/<%=  post.id%>"><button>DELETE</button></a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit</title>
+    <style>
+        body{
+    background-color: rgb(255, 233, 233);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+    </style>
+</head>
+<body>
+    <h1>Make An Edit</h1><hr>
+    <form class="form" method="post" action="/edit/<%=post.id%>">
+        <label for="title">Title</label>
+        <input name="title" type="text" required value="<%=post.title%>">
+        <label for="content">Body</label>
+        <textarea name="content" type="text" rows="10" cols="50"  required><%=post.content%></textarea><br>
+        <button type="submit">Save</button>
+    </form>
+</body>
+</html>
