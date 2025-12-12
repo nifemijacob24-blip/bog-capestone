@@ -10,10 +10,14 @@ body{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    width: 80vw;
 }
 .latest{
     background-color: aliceblue;
     width: 80vw;
+    text-align: center;
+}
+h1{
     text-align: center;
 }
 
